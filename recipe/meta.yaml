@@ -1,6 +1,6 @@
 {% set name = "forestci" %}
-{% set version = "0.9" %}
-{% set sha256 = "175397148b9f7ddfb02a9b82fb9d0e0039fd292d149d5add16140c6a4111580c" %}
+{% set version = "0.9.1" %}
+{% set sha256 = "1c9c74fc1b651300b7fd083577663d3386f6fd10e2d9cba6c3c0fea807100c57" %}
 
 package:
   name: {{ name|lower }}
